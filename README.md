@@ -1,0 +1,1 @@
+# Smart-real-time-monitoring-and-inspection-app
